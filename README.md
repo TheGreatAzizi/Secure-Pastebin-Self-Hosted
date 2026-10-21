@@ -22,6 +22,7 @@ Share sensitive text securely. Encryption happens in the browser before upload, 
 
 ---
 
+
 ## ✨ Features
 
 - 🔒 **Client-side AES-256-GCM encryption** using the native Web Crypto API
